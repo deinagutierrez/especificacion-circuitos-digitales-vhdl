@@ -1,0 +1,78 @@
+
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+ 
+ 
+ENTITY tb_multi_radix4_v2 IS
+END tb_multi_radix4_v2;
+ 
+ARCHITECTURE behavior OF tb_multi_radix4_v2 IS 
+ 
+    -- Component Declaration for the Unit Under Test (UUT)
+ 
+    COMPONENT multi_radix4_v2
+    PORT(
+         clk : IN  std_logic;
+         rst : IN  std_logic;
+         a : IN  std_logic_vector(7 downto 0);
+         b : IN  std_logic_vector(7 downto 0);
+         res : OUT  std_logic_vector(16 downto 0);
+         ready : OUT  std_logic
+        );
+    END COMPONENT;
+    
+
+   --Inputs
+   signal clk : std_logic := '0';
+   signal rst : std_logic := '0';
+   signal a : std_logic_vector(7 downto 0) := (others => '0');
+   signal b : std_logic_vector(7 downto 0) := (others => '0');
+
+ 	--Outputs
+   signal res : std_logic_vector(16 downto 0);
+   signal ready : std_logic;
+
+   -- Clock period definitions
+   constant clk_period : time := 10 ns;
+ 
+BEGIN
+ 
+	-- Instantiate the Unit Under Test (UUT)
+   uut: multi_radix4_v2 PORT MAP (
+          clk => clk,
+          rst => rst,
+          a => a,
+          b => b,
+          res => res,
+          ready => ready
+        );
+
+   -- Clock process definitions
+   clk_process :process
+   begin
+		clk <= '0';
+		wait for clk_period/2;
+		clk <= '1';
+		wait for clk_period/2;
+   end process;
+ 
+
+   -- Stimulus process
+   stim_proc: process
+   begin		
+      -- hold reset state for 100 ns.
+      rst <= '0';
+		wait for 10 ns;
+		
+		rst <= '1';
+		a <= "00000101";
+		b <= "00000101";
+		
+		wait for 300 ns;
+
+      -- insert stimulus here 
+
+      wait;
+   end process;
+
+END;

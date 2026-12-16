@@ -1,0 +1,34 @@
+NET	"clk"	LOC =	P56;
+NET	"rst"	LOC =	P38;
+NET CLK PERIOD = 20 ns;
+
+# OUTPUT
+NET  "select_d(3)"  LOC = P57; # invertido para empezar desde 4 a 1
+NET  "select_d(2)"  LOC = P66;
+NET  "select_d(1)"  LOC = P74;
+NET  "select_d(0)"  LOC = P78;
+
+NET  "digito_d(0)"  LOC = P80;
+NET  "digito_d(1)"  LOC = P82;
+NET  "digito_d(2)"  LOC = P84;
+NET  "digito_d(3)"  LOC = P87;
+NET  "digito_d(4)"  LOC = P92;
+NET  "digito_d(5)"  LOC = P97;
+NET  "digito_d(6)"  LOC = P94;
+NET  "digito_d(7)"  LOC = P99;
+
+NET  "fil(0)"  LOC = P29;
+NET  "fil(1)"  LOC = P26;
+NET  "fil(2)"  LOC = P23;
+NET  "fil(3)"	LOC = P21;
+
+# INPUT
+NET  "col(0)"  LOC = P144;
+NET  "col(1)"  LOC = P142;
+NET  "col(2)"  LOC = P140;
+NET  "col(3)"	LOC = P138;
+
+NET  "col(0)"  PULLDOWN;
+NET  "col(1)"  PULLDOWN;
+NET  "col(2)"  PULLDOWN;
+NET  "col(3)"  PULLDOWN;

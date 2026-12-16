@@ -1,0 +1,26 @@
+NET	"clk"	LOC =	P56;
+NET	"rst"	LOC =	P38;
+NET CLK PERIOD = 20 ns;
+
+# OUTPUT
+NET  "tecla(0)"	LOC = P134; # led 1
+NET  "tecla(1)"	LOC = P133;	# led 2
+NET  "tecla(2)"  	LOC = P132;	# led 3
+NET  "tecla(3)"  	LOC = P131;	# led 4
+NET  "ready" 		LOC = P123;	# led 8
+
+NET  "fil(0)"  LOC = P29;
+NET  "fil(1)"  LOC = P26;
+NET  "fil(2)"  LOC = P23;
+NET  "fil(3)"	LOC = P21;
+
+# INPUT
+NET  "col(0)"  LOC = P144;
+NET  "col(1)"  LOC = P142;
+NET  "col(2)"  LOC = P140;
+NET  "col(3)"	LOC = P138;
+
+NET  "col(0)"  PULLDOWN;
+NET  "col(1)"  PULLDOWN;
+NET  "col(2)"  PULLDOWN;
+NET  "col(3)"  PULLDOWN;

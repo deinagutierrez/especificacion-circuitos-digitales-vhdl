@@ -1,0 +1,18 @@
+NET "clk" LOC = P56;
+NET "rst" LOC = P38;
+NET "luces[0]" LOC = P133;
+NET "luces[1]"	LOC = P134;
+NET "luces[2]" LOC = P132;
+NET "luces[3]" LOC = P131;
+NET "luces[4]" LOC = P127;
+NET "luces[5]" LOC = P126;
+NET "luces[6]" LOC = P124;
+NET "luces[7]" LOC = P123;
+
+NET "der" LOC = PULLDOWN;		
+NET "izq" LOC = PULLDOWN;	
+NET "baliza" LOC = PULLDOWN;
+NET "der" LOC = P98;
+NET "izq" LOC = P100;
+NET "baliza" LOC = P143;
+NET clk PERIOD = 20ns;
